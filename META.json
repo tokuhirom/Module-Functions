@@ -45,7 +45,7 @@
             "Exporter" : "0",
             "Sub::Identify" : "0.04",
             "parent" : "0",
-            "perl" : "5.008005"
+            "perl" : "5.024"
          }
       },
       "test" : {
